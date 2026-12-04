@@ -1,11 +1,11 @@
 # Translations
 
-ClipKeeper uses [Transifex](https://app.transifex.com/danielnylander/clipkeeper/) for translation management.
+ClipKeeper uses [Transifex](https://www.danielnylander.se/translations) for translation management.
 
 ## How to Translate
 
 1. Create a free account on [Transifex](https://www.transifex.com/)
-2. Join the [ClipKeeper project](https://app.transifex.com/danielnylander/clipkeeper/)
+2. Join the [ClipKeeper project](https://www.danielnylander.se/translations)
 3. Select your language and start translating
 
 ## For Developers
